@@ -27,6 +27,6 @@ public class ProductoCreateRequestDto {
     private Integer stock;
 
     @NotNull(message = "La categoría es requerida")
-    private Long categoriaId;
+    private Long idCategoria;
 
 }
